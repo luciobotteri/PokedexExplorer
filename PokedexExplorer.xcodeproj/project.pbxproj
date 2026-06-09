@@ -6,11 +6,27 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		AF47EEAB2FD8322A000AD5A9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AFCCB7F92FD661FF00483719 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AFCCB8002FD661FF00483719;
+			remoteInfo = PokedexExplorer;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		AF47EEA72FD8322A000AD5A9 /* PokedexExplorerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PokedexExplorerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		AFCCB8012FD661FF00483719 /* PokedexExplorer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PokedexExplorer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		AF47EEA82FD8322A000AD5A9 /* PokedexExplorerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PokedexExplorerTests;
+			sourceTree = "<group>";
+		};
 		AFCCB8032FD661FF00483719 /* PokedexExplorer */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = PokedexExplorer;
@@ -19,6 +35,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		AF47EEA42FD8322A000AD5A9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		AFCCB7FE2FD661FF00483719 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -33,6 +56,7 @@
 			isa = PBXGroup;
 			children = (
 				AFCCB8032FD661FF00483719 /* PokedexExplorer */,
+				AF47EEA82FD8322A000AD5A9 /* PokedexExplorerTests */,
 				AFCCB8022FD661FF00483719 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				AFCCB8012FD661FF00483719 /* PokedexExplorer.app */,
+				AF47EEA72FD8322A000AD5A9 /* PokedexExplorerTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +73,29 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		AF47EEA62FD8322A000AD5A9 /* PokedexExplorerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF47EEAF2FD8322A000AD5A9 /* Build configuration list for PBXNativeTarget "PokedexExplorerTests" */;
+			buildPhases = (
+				AF47EEA32FD8322A000AD5A9 /* Sources */,
+				AF47EEA42FD8322A000AD5A9 /* Frameworks */,
+				AF47EEA52FD8322A000AD5A9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF47EEAC2FD8322A000AD5A9 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AF47EEA82FD8322A000AD5A9 /* PokedexExplorerTests */,
+			);
+			name = PokedexExplorerTests;
+			packageProductDependencies = (
+			);
+			productName = PokedexExplorerTests;
+			productReference = AF47EEA72FD8322A000AD5A9 /* PokedexExplorerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		AFCCB8002FD661FF00483719 /* PokedexExplorer */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = AFCCB80C2FD6620000483719 /* Build configuration list for PBXNativeTarget "PokedexExplorer" */;
@@ -77,9 +125,14 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2600;
+				LastSwiftUpdateCheck = 2640;
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
+					AF47EEA62FD8322A000AD5A9 = {
+						CreatedOnToolsVersion = 26.4.1;
+						LastSwiftMigration = 2640;
+						TestTargetID = AFCCB8002FD661FF00483719;
+					};
 					AFCCB8002FD661FF00483719 = {
 						CreatedOnToolsVersion = 26.0;
 					};
@@ -100,11 +153,19 @@
 			projectRoot = "";
 			targets = (
 				AFCCB8002FD661FF00483719 /* PokedexExplorer */,
+				AF47EEA62FD8322A000AD5A9 /* PokedexExplorerTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		AF47EEA52FD8322A000AD5A9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		AFCCB7FF2FD661FF00483719 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,6 +176,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		AF47EEA32FD8322A000AD5A9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		AFCCB7FD2FD661FF00483719 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -124,7 +192,62 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		AF47EEAC2FD8322A000AD5A9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AFCCB8002FD661FF00483719 /* PokedexExplorer */;
+			targetProxy = AF47EEAB2FD8322A000AD5A9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		AF47EEAD2FD8322A000AD5A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J57KMXX8U2;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.luciobotteri.PokedexExplorerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PokedexExplorer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PokedexExplorer";
+			};
+			name = Debug;
+		};
+		AF47EEAE2FD8322A000AD5A9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J57KMXX8U2;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.luciobotteri.PokedexExplorerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PokedexExplorer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PokedexExplorer";
+			};
+			name = Release;
+		};
 		AFCCB80A2FD6620000483719 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -313,6 +436,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		AF47EEAF2FD8322A000AD5A9 /* Build configuration list for PBXNativeTarget "PokedexExplorerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF47EEAD2FD8322A000AD5A9 /* Debug */,
+				AF47EEAE2FD8322A000AD5A9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		AFCCB7FC2FD661FF00483719 /* Build configuration list for PBXProject "PokedexExplorer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
